@@ -50,6 +50,9 @@ export default function LasPalmasSupport() {
           <p className="mt-3 text-slate-700">
             Para ayuda con una invitación o para aclarar un registro, comunícate con la persona que administra tu privada.
           </p>
+          <a href="mailto:juegosconfrijolin@gmail.com" className="mt-4 inline-block break-all font-semibold text-blue-800 underline underline-offset-4">
+            juegosconfrijolin@gmail.com
+          </a>
           <p className="mt-3 text-slate-700">
             Si reportas una falla, incluye la versión de iOS, la pantalla y lo que estabas haciendo.
             Evita incluir contraseñas o comprobantes con datos personales.
