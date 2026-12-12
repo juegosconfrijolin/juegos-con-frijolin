@@ -58,6 +58,11 @@ export default function LasPalmasSupport() {
             Evita incluir contraseñas o comprobantes con datos personales.
           </p>
         </section>
+        <footer className="mt-8 border-t border-slate-200 pt-5">
+          <Link href="/LASPALAMAS/privacidad" className="font-semibold text-blue-800 underline underline-offset-4">
+            Política de privacidad
+          </Link>
+        </footer>
       </div>
     </main>
   );
